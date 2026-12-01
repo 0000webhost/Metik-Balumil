@@ -1,0 +1,1 @@
+export default function PurchasePending(){return <main className="legal-page"><p className="eyebrow">JMETIK BALAMIL · PEDIDO</p><h1>Tu pago está pendiente.</h1><p>El pedido no se considerará confirmado hasta verificar el estado del pago con Mercado Pago.</p><a className="under-link" href="/">Volver al inicio ↗</a></main>}

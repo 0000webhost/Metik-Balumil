@@ -1,0 +1,21 @@
+# Lista de publicación — Jmetik Balamil
+
+- [ ] Logotipo original y favicon aprobados.
+- [ ] Fotografía auténtica con autorizaciones de uso.
+- [ ] Catálogo real: SKU, nombre, descripción, precio MXN, inventario, dimensiones y peso.
+- [ ] Traducciones revisadas: español, inglés, francés y chino.
+- [ ] Misión y visión validadas por la cooperativa.
+- [ ] Aviso de privacidad y política de cookies revisados legalmente.
+- [ ] Términos, pagos, cancelaciones, devoluciones, garantías y envíos publicados.
+- [ ] Supabase configurado; RLS y políticas probadas.
+- [ ] Resend configurado con dominio verificado y plantillas.
+- [ ] Mercado Pago probado en sandbox y producción.
+- [ ] Webhook de pago con validación de firma y consulta de estado implementado.
+- [ ] Checkout con datos de cliente y dirección.
+- [ ] Tarifas, restricciones, aduanas e impuestos internacionales definidos.
+- [ ] Inventario y precios verificados en servidor.
+- [ ] Protección anti-spam, rate limiting y validación de entradas.
+- [ ] Consentimiento de cookies probado y scripts no esenciales bloqueados antes del consentimiento.
+- [ ] SEO técnico, sitemap, Search Console y analítica consentida.
+- [ ] Accesibilidad, rendimiento móvil y pruebas de compra completadas.
+- [ ] Dominio, SSL, backups y monitoreo configurados.

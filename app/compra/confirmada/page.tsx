@@ -1,0 +1,1 @@
+export default function PurchaseSuccess(){return <main className="legal-page"><p className="eyebrow">JMETIK BALAMIL · PEDIDO</p><h1>Gracias por tu compra.</h1><p>Mercado Pago te mostrará el estado de tu operación. La confirmación definitiva del pedido se realizará una vez que el servidor verifique el pago.</p><a className="under-link" href="/">Volver al inicio ↗</a></main>}

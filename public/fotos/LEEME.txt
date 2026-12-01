@@ -1,0 +1,12 @@
+FOTOGRAFÍAS REALES DE JMETIK BALAMIL
+
+Coloca aquí fotografías propias y aprobadas por las tejedoras para sustituir las imágenes temporales de referencia.
+Nombres sugeridos:
+- portada.jpg       fotografía horizontal de las tejedoras trabajando o del telar
+- comunidad.jpg     retrato documental del colectivo
+- proceso.jpg       manos, hilos y proceso de tejido
+- detalle.jpg       detalle real de una textura o técnica textil
+- taller.jpg        espacio de trabajo / comunidad
+
+No uses fotografías de catálogo ajenas como si fueran piezas o integrantes reales de Jmetik Balamil.
+Las imágenes actuales de referencia pueden cambiarse en app/page.tsx (objeto photos) y en app/globals.css (collection-photo-main).

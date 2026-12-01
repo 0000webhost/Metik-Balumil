@@ -1,0 +1,21 @@
+JMETIK BALAMIL — PAQUETE CORREGIDO
+
+CAMBIOS:
+- El contenido ya no se oculta esperando a que JavaScript active una animación.
+- Se corrigió la portada para eliminar marcos y pies de foto decorativos.
+- Se conserva el selector de idioma propio (ES/EN/FR/中文) y el aviso de cookies.
+- Se reescribió el endpoint de checkout con tipos explícitos y cálculo de totalMxn.
+- Se comprobaron las rutas de imágenes locales usadas por las páginas.
+
+CÓMO SUBIR:
+1. En GitHub abre el repositorio JMETIK-BALAMIL.
+2. Sube/reemplaza el contenido de estas carpetas: app, components, lib, public y supabase.
+3. Conserva también package.json, tsconfig.json, next-env.d.ts, .gitignore y .env.example.
+4. NO subas .env.local ni credenciales.
+5. No borres variables de entorno en Vercel/Supabase.
+6. Commit a main y espera a que Vercel muestre Ready.
+
+IMPORTANTE:
+No se pudo completar npm install/build en este entorno por límite de ejecución.
+Por eso este paquete aún necesita validación final de build en Vercel.
+Mercado Pago real requiere credenciales y webhook configurados.

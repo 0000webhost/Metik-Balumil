@@ -1,0 +1,1 @@
+export default function PurchaseError(){return <main className="legal-page"><p className="eyebrow">JMETIK BALAMIL · PEDIDO</p><h1>No se completó el pago.</h1><p>Puedes volver a la tienda o contactar al equipo para recibir ayuda con tu pedido.</p><a className="under-link" href="/">Volver a la tienda ↗</a></main>}
